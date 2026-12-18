@@ -37,7 +37,7 @@
    const box=by('input',archive),filters=[...archive.querySelectorAll('[data-filter]')],rows=[...archive.querySelectorAll('.listing')];
    let category='all';
    function apply(updateURL=true){
-     const matches=new Set(results(box.value,category).map(w=>w.id));
+     const matches=new Set(results(box.value,category).filter(w=>w.id!=="digital").map(w=>w.id));
      rows.forEach(row=>row.hidden=!matches.has(row.dataset.key));
      filters.forEach(button=>button.setAttribute('aria-pressed',button.dataset.filter===category));
      by('.amount').textContent=count(matches.size);by('.empty').hidden=!!matches.size;
