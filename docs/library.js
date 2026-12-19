@@ -365,4 +365,4 @@ window.portfolio=[
   "terms": "COVID-19 vaccination and public awareness Digital coverage of Qatar’s vaccine rollout with Hamad Medical Corporation and Primary Health Care Corporation.  2020–2021 Gulf Times Health Communication "
  }
 ];
-window.portfolio.push({id:"digital",title:"Digital Media",url:"digital.html",outlet:"Gulf Times",date:"2020–2022",categories:[],terms:"Digital Media social Instagram quiz vaccine video election Biden Afghanistan Malala Barshim Tokyo Olympic mask pledge family FIFA Arab Cup football Gulf Times 2020 2021 2022"})
+window.portfolio.push({id:"digital",title:"Digital Media",url:"digital.html",outlet:"Gulf Times",date:"2020–2022",categories:[],terms:"Digital Media social Instagram quiz vaccine video club world cup Lewandowski Barshim Tokyo Olympic mask pledge family FIFA Arab Cup football Gulf Times 2020 2021 2022"})

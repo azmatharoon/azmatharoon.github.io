@@ -110,3 +110,12 @@
 .casework details{font:500 .88rem var(--ui);color:var(--accent)}.casework details p{max-width:850px;font-size:.93rem;margin-top:12px}.casework summary{cursor:pointer}.casework details a{text-decoration:underline}
 @media(max-width:980px){.samples{grid-template-columns:1fr 1fr;row-gap:24px}.desk{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:5%;padding:20px}.dist{margin:0;border:none;padding:0}}
 @media(max-width:680px){.casework .kicker{letter-spacing:.06em;font-size:.72rem}.counts{font-size:.79rem;grid-template-columns:1.12fr .86fr 1fr;padding:14px 3%}.counts strong{font-size:clamp(21px,6vw,32px)}.storytext,.samples,.desk{grid-template-columns:1fr;gap:18px}.maskline{grid-template-columns:32% 1fr;gap:5%}.maskline h3{font-size:1.5rem}.maskline p{font-size:.9rem;overflow-wrap:anywhere}.casework h2{font-size:clamp(30px,8.4vw,40px)}}
+.casework h2{font:700 clamp(33px,3.55vw,54px)/1.09 var(--ui);letter-spacing:-.048em}
+.casework h2 em{font-style:normal}.counts strong{font:700 clamp(30px,3.1vw,48px)/1.05 var(--ui);letter-spacing:-.05em}
+.sportsdeck{max-width:78ch;margin:0 0 32px}.sportsgrid{display:grid;gap:3%;grid-template-columns:.63fr 1fr 1fr}
+.sportsgrid .piece{background:#ecf2f2;aspect-ratio:1;display:grid;place-items:center}
+.sportsgrid figure:first-child .piece{aspect-ratio:.63}
+.sportsgrid figure:first-child .poster{width:82%}
+.sportsgrid .piece,.desk,.casework .piece{overflow:hidden;border-radius:10px}
+.dpromo>a{align-items:center}
+@media(max-width:680px){.sportsgrid{display:flex;flex-direction:column;gap:32px}.sportsgrid figure:first-child .poster{width:68%}.sportsgrid figure:first-child .piece{aspect-ratio:.73}.counts strong{font-size:6vw}}
