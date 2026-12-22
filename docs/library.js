@@ -42,7 +42,7 @@ window.portfolio=[
   "categories": [
    "commissioned"
   ],
-  "terms": "Formula 1 touches down in Doha A press release about the Boeing 777 that Qatar Airways unveiled in Formula 1 colors ahead of the Qatar Grand Prix.  October 2023 Qatar Airways Commissioned Work "
+  "terms": "Formula 1 touches down in Doha I wrote this release when Qatar Airways unveiled a Boeing 777 in Formula 1 colors ahead of the Qatar Grand Prix.  October 2023 Qatar Airways Client work "
  },
  {
   "id": "mothers",
@@ -244,6 +244,17 @@ window.portfolio=[
   "terms": "A sporting chance A look at Doha through the eyes of a visitor ahead of the 2022 World Cup.  September 2019 Gulf Times Features "
  },
  {
+  "id": "lovelocal",
+  "title": "Finding local voices for #LoveLocal",
+  "url": "https://www.gulf-times.com/article/651523/qatar/meta-lovelocal-campaign-returns-to-support-small-businesses-during-the-holiday-season",
+  "outlet": "Meta",
+  "date": "December 2022",
+  "categories": [
+   "commissioned"
+  ],
+  "terms": "Finding local voices for #LoveLocal I identified book clubs and content creators in Qatar for Meta’s Middle East team. The campaign featured small businesses across the region on Facebook and Instagram.  December 2022 Meta Client work Love Local influencers creators community outreach Gulf Times"
+ },
+ {
   "id": "alpine",
   "title": "Qatar Airways and BWT Alpine F1 Team count down to the Qatar Airways Qatar Grand Prix 2023",
   "url": "https://www.qatarairways.com/press-releases/en-WW/229661-qatar-airways-and-bwt-alpine-f1-team-count-down-to-the-qatar-airways-qatar-grand-prix-2023/",
@@ -252,7 +263,7 @@ window.portfolio=[
   "categories": [
    "commissioned"
   ],
-  "terms": "Qatar Airways and BWT Alpine F1 Team count down to the Qatar Airways Qatar Grand Prix 2023   2023 Qatar Airways Commissioned Work "
+  "terms": "Qatar Airways and BWT Alpine F1 Team count down to the Qatar Airways Qatar Grand Prix 2023   2023 Qatar Airways Client work "
  },
  {
   "id": "worldcup",
@@ -263,7 +274,7 @@ window.portfolio=[
   "categories": [
    "commissioned"
   ],
-  "terms": "Qatar Airways concludes the FIFA World Cup Qatar 2022 as Official Airline of the Journey   December 2022 Qatar Airways Commissioned Work "
+  "terms": "Qatar Airways concludes the FIFA World Cup Qatar 2022 as Official Airline of the Journey I wrote the airline’s closing release and coordinated media visits with the agency team during the tournament.  December 2022 Qatar Airways Client work media relations press visits agency PR account manager airline FIFA journalists"
  },
  {
   "id": "global",
@@ -274,7 +285,7 @@ window.portfolio=[
   "categories": [
    "commissioned"
   ],
-  "terms": "Qatar Airways hits the circuit as global partner of Formula 1   February 2023 Qatar Airways Commissioned Work "
+  "terms": "Qatar Airways hits the circuit as global partner of Formula 1   February 2023 Qatar Airways Client work "
  },
  {
   "id": "resort",
@@ -285,7 +296,7 @@ window.portfolio=[
   "categories": [
    "commissioned"
   ],
-  "terms": "Qatar Airways celebrates the opening of Fuwairit Kite Beach Resort   October 2022 Qatar Airways Commissioned Work "
+  "terms": "Qatar Airways celebrates the opening of Fuwairit Kite Beach Resort   October 2022 Qatar Airways Client work "
  },
  {
   "id": "laith",
@@ -296,7 +307,7 @@ window.portfolio=[
   "categories": [
    "commissioned"
   ],
-  "terms": "PUBG Mobile marks fourth Arabic anniversary with first Arabic character Laith   December 2022 PUBG Mobile Commissioned Work "
+  "terms": "PUBG Mobile marks fourth Arabic anniversary with first Arabic character Laith   December 2022 PUBG Mobile Client work "
  },
  {
   "id": "messi",
@@ -307,7 +318,7 @@ window.portfolio=[
   "categories": [
    "commissioned"
   ],
-  "terms": "PUBG Mobile reveals new collaboration with football star Lionel Messi   November 2022 PUBG Mobile Commissioned Work "
+  "terms": "PUBG Mobile reveals new collaboration with football star Lionel Messi   November 2022 PUBG Mobile Client work "
  },
  {
   "id": "ducati",
@@ -318,7 +329,7 @@ window.portfolio=[
   "categories": [
    "commissioned"
   ],
-  "terms": "PUBG Mobile partners with Italian motorcycle brand Ducati   May 2023 PUBG Mobile Commissioned Work "
+  "terms": "PUBG Mobile partners with Italian motorcycle brand Ducati   May 2023 PUBG Mobile Client work "
  },
  {
   "id": "cloud",
@@ -329,7 +340,7 @@ window.portfolio=[
   "categories": [
    "commissioned"
   ],
-  "terms": "Cloud is the engine required to drive the next wave of innovation within financial services    PwC Middle East Commissioned Work "
+  "terms": "Cloud is the engine required to drive the next wave of innovation within financial services    PwC Middle East Client work "
  },
  {
   "id": "tax",
@@ -340,7 +351,7 @@ window.portfolio=[
   "categories": [
    "commissioned"
   ],
-  "terms": "PwC tax guide highlights Qatar’s investor-friendly business landscape   June 2023 PwC Middle East Commissioned Work "
+  "terms": "PwC tax guide highlights Qatar’s investor-friendly business landscape   June 2023 PwC Middle East Client work "
  },
  {
   "id": "campaign",
